@@ -1,0 +1,1 @@
+In order to add support for a new database, the following things should be done ... (TBC)
